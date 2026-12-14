@@ -261,4 +261,4 @@ src/
 
 ## 许可
 
-Mozilla Public License 2.0，见 [LICENSE](./LICENSE)。
+ISC 许可证，见 [LICENSE](./LICENSE)。
